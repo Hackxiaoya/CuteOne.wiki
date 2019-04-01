@@ -1,1 +1,1 @@
-Welcome to the CuteOne wiki!
+具体更新和修复请看功能列表；
